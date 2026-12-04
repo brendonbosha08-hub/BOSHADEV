@@ -1,6 +1,6 @@
 # BOSHADEV: Bosha portfolio
 
-Portfolio website for **Bosha**, Brendon Bosha's digital studio: websites and web apps, installable mobile apps, AI automation, database and backend systems, **social media marketing** and **brand marketing**.
+Website for **Bosha**, a digital agency founded by Brendon Bosha: websites and web apps, installable mobile apps, AI automation, database and backend systems, **social media marketing** and **brand marketing**.
 
 It is a static site with no build step: `index.html`, plus images and a small icon script in `assets/`.
 
