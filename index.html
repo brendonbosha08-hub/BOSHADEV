@@ -125,6 +125,29 @@ nav .btn{min-height:42px;padding:0 16px}
 .grow .card{background:linear-gradient(170deg,#0f1b2c,var(--card) 60%);border-color:#1f3754}
 .new{align-self:flex-start;font-size:12px;font-weight:600;color:#fff;background:var(--blue);border-radius:999px;padding:3px 10px}
 .ttl{display:flex;justify-content:space-between;align-items:center;gap:10px}
+/* pricing */
+.pricing{background:linear-gradient(180deg,var(--bg),#071222 50%,var(--bg))}
+.line{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding-block:28px;border-top:1px solid var(--line)}
+.line>header h3{font-size:24px}
+.line>header p{color:var(--muted);font-size:15px;margin-top:8px}
+.tiers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.tier{position:relative;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.tier.top{background:linear-gradient(170deg,#0f2440,var(--card) 65%);border-color:#24507f}
+.tier .tn{color:var(--blue2);font-size:14px;font-weight:600}
+.tier h4{margin:0;font:700 19px/1.25 Montserrat,sans-serif;letter-spacing:-.01em}
+.price{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.price b{font:800 clamp(36px,4vw,46px)/1 Montserrat,sans-serif;letter-spacing:-.02em}
+.price span{color:var(--muted);font-size:14px}
+.mo{display:flex;justify-content:space-between;gap:10px;padding:10px 12px;border-radius:10px;background:#0a0f17;border:1px solid var(--line);font-size:14px;color:var(--muted)}
+.mo strong{color:var(--ink);white-space:nowrap}
+.tier ul{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:14px;color:#c8d2df}
+.tier li{display:flex;gap:9px}
+.tier li::before{content:"";flex:none;width:6px;height:6px;margin-top:8px;border-radius:2px;background:var(--blue);transform:rotate(45deg)}
+.tier .btn{margin-top:auto;justify-content:center}
+.pnote{color:var(--muted);font-size:15px;margin-top:20px}
+.pnote a{color:var(--blue2)}
+@media(max-width:980px){.line{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.tiers{grid-template-columns:minmax(0,1fr)}}
 /* process */
 .proc{background:var(--bg2);position:relative;overflow:hidden}
 .route{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px;margin-top:8px}
@@ -253,7 +276,7 @@ footer .tag{color:var(--blue2);font-weight:500}
   <div class="wrap">
     <a class="logo" href="#home" aria-label="Bosha home"><img src="assets/logo.png" alt="Bosha" width="100" height="34"></a>
     <div class="links">
-      <a href="#services">Services</a><a href="#process">Process</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
+      <a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#process">Process</a><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a>
     </div>
     <a class="btn pri" href="https://wa.me/263778666380?text=Hi%20Brendon%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener"><i data-lucide="message-circle"></i>Hire me</a>
   </div>
@@ -327,6 +350,24 @@ footer .tag{color:var(--blue2);font-weight:500}
       <header><h3>Grow</h3><p>Marketing that gets that software seen and used.</p></header>
       <div class="svc" id="grow"></div>
     </div>
+  </div>
+</section>
+
+<section class="band pricing" id="pricing">
+  <div class="wrap">
+    <div class="head">
+      <h2>Simple packages with the marketing built in</h2>
+      <p class="lede">A one-off setup fee, then a monthly fee for hosting and management. Prices in US dollars. Ad spend is paid separately, straight to the platform.</p>
+    </div>
+    <div class="line">
+      <header><h3>Websites</h3><p>Informational and lead-capture sites</p></header>
+      <div class="tiers" id="lineA"></div>
+    </div>
+    <div class="line">
+      <header><h3>Web apps</h3><p>Website plus an installable customer app (PWA)</p></header>
+      <div class="tiers" id="lineB"></div>
+    </div>
+    <p class="pnote">Need something bigger, such as a full platform, an Android app or a custom system? <a href="#contact">Ask for a custom quote</a>.</p>
   </div>
 </section>
 
@@ -518,6 +559,21 @@ const grow=[
 const card=s=>`<article class="card"><div class="ttl"><span class="ic"><i data-lucide="${s.i}"></i></span>${s.n?'<span class="new">New</span>':''}</div><h3>${s.t}</h3><p>${s.d}</p><ul>${s.l.map(x=>`<li>${x}</li>`).join('')}</ul><a class="q" href="${q(s.t.toLowerCase())}" target="_blank" rel="noopener">Get a quote <i data-lucide="arrow-right" style="width:16px;height:16px"></i></a></article>`;
 $("build").innerHTML=build.map(card).join('');
 $("grow").innerHTML=grow.map(card).join('');
+
+const tiers={
+ lineA:[
+  {n:"Tier 1",t:"Website only",s:80,m:10,mn:"Hosting",l:["3 to 5 page mobile-friendly website","WhatsApp button and contact form","SSL certificate and cloud hosting"]},
+  {n:"Tier 2",t:"Website + social media",s:130,m:35,mn:"Hosting + management",l:["Everything in Tier 1","Social media page optimisation","6 to 8 posts a month (2 a week)","Basic website edits"]},
+  {n:"Tier 3",t:"Website + social + ads",s:180,m:70,mn:"Hosting + management",top:1,l:["Everything in Tier 2","Meta Pixel and analytics setup","10 to 12 posts a month","1 to 2 ad campaigns a month (ad spend separate)"]}
+ ],
+ lineB:[
+  {n:"Tier 1",t:"Web app only",s:100,m:10,mn:"Hosting",l:["Website plus installable home-screen app (PWA)","Customer enquiry and booking portal","SSL certificate and hosting"]},
+  {n:"Tier 2",t:"Web app + social media",s:150,m:50,mn:"Hosting + management",l:["Everything in Tier 1","Live chat and messaging integration","8 posts a month (2 a week) driving traffic to the app","App maintenance"]},
+  {n:"Tier 3",t:"Web app + social + ads",s:200,m:100,mn:"Hosting + management",top:1,l:["Everything in Tier 2","Deep conversion tracking","12 posts a month (3 a week)","2 targeted ad campaigns a month (ad spend separate)"]}
+ ]};
+const lineName={lineA:"Website",lineB:"Web app"};
+const usd=n=>"$"+n;
+for(const k in tiers)$(k).innerHTML=tiers[k].map(x=>`<article class="tier${x.top?' top':''}"><span class="tn">${x.n}</span><h4>${x.t}</h4><div class="price"><b>${usd(x.s)}</b><span>one-off setup</span></div><div class="mo"><span>${x.mn}</span><strong>${usd(x.m)} / month</strong></div><ul>${x.l.map(i=>`<li>${i}</li>`).join('')}</ul><a class="btn ${x.top?'pri':'gho'}" href="${WA+encodeURIComponent("Hi Brendon, I'd like the "+lineName[k]+" "+x.n+" package: "+x.t+" ("+usd(x.s)+" setup + "+usd(x.m)+"/month).")}" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>Choose ${x.n}</a></article>`).join('');
 
 const steps=[
  {i:"search",t:"Discover",d:"We talk through your business, customers and goals."},
