@@ -54,7 +54,7 @@ put("route",steps.map(s=>`<div class="st${s.g?' g':''}"><div class="dot"><i data
 /* ---------- software projects ---------- */
 const P=[
  {c:"web",ty:"Client website · Construction",t:"Dynamic Structures",m:"build",h:"#d9a21b",d:"Construction company website with project gallery, before and after comparisons and a pricing calculator.",f:["Project gallery and before/after sliders","Pricing guide calculator","Contact forms and lead capture"],x:["Next.js","Tailwind CSS","Image optimisation"],k:[["Live site","https://www.dynamicstructureszim.co.zw","external-link"]]},
- {c:"web",ty:"Web application · Fintech",t:"Nova Fintech Dashboard",m:"chart",h:"#0c86f3",d:"Real-time crypto and stock trading dashboard with portfolio tracking and live analytics.",f:["Live price updates via WebSockets","Interactive charts and portfolio analytics","Price alerts and watchlists"],x:["Next.js","Tailwind CSS","Supabase","Recharts","WebSockets"],k:[["Live demo","https://tinyurl.com/NovaFintech","external-link"]]},
+ {c:"web",ty:"Web application · Fintech",t:"Nova Fintech Dashboard",m:"chart",h:"#ff7a59",d:"Real-time crypto and stock trading dashboard with portfolio tracking and live analytics.",f:["Live price updates via WebSockets","Interactive charts and portfolio analytics","Price alerts and watchlists"],x:["Next.js","Tailwind CSS","Supabase","Recharts","WebSockets"],k:[["Live demo","https://tinyurl.com/NovaFintech","external-link"]]},
  {c:"saas",ty:"Enterprise SaaS",t:"BOHSA Attendance & Payroll",m:"table",h:"#1fa774",d:"Employee attendance and payroll management system with NSSA and PAYE calculations.",f:["Admin: company settings, employees and payroll","Employees: clock in and out, leave, payslips","Real-time updates and automated calculations"],x:["Full-stack web app","Real-time updates","Automated payroll"],k:[["Live demo","https://tinyurl.com/BoshaDev","external-link"]]},
  {c:"web",ty:"Web platform · Property",t:"ZIMHousing",m:"tiles",h:"#e0832a",d:"Property discovery and rental platform connecting tenants with listings across Zimbabwe.",f:["Searchable property listings","Rental booking flow","Responsive, image-rich gallery"],x:["Next.js","Tailwind CSS","Database integration"],k:[["Request demo",q("a demo of ZIMHousing"),"message-circle"]]},
  {c:"web",ty:"Web platform · Travel",t:"Delux Comfort Lodge Booking",m:"hero",h:"#b8873b",d:"Luxury lodge booking experience with an immersive gallery and reservation flow.",f:["Immersive property gallery","Online reservation flow","Mobile-first responsive design"],x:["Next.js","Tailwind CSS","Image optimisation"],k:[["Request demo",q("a demo of Delux Comfort Lodge"),"message-circle"]]},
@@ -79,7 +79,7 @@ const filt=$("filt"),grid=$("grid");
 if(filt&&grid){
  const tabs=[["all","All"],["web","Web"],["saas","SaaS"],["mobile","Mobile"]];
  filt.innerHTML=tabs.map(([k,n],i)=>`<button type="button" data-k="${k}" aria-pressed="${i==0}">${n}</button>`).join('');
- grid.innerHTML=P.map((p,i)=>`<article class="pj${i===0||i===P.length-1?' wide':''}" data-c="${p.c}"><div class="thumb" style="--t1:linear-gradient(150deg,${p.h},${p.h}55 60%,#0a0e15)"><div class="win"><div class="dots"><i></i><i></i><i></i></div>${mock(p.m,p.h)}</div></div><div class="pb"><span class="ty">${p.ty}</span><h3>${p.t}</h3><p>${p.d}</p><ul>${p.f.map(f=>`<li>${f}</li>`).join('')}</ul><div class="tech">${p.x.map(t=>`<span>${t}</span>`).join('')}</div><div class="pl">${p.k.map(([a,u,ic])=>`<a href="${u}" target="_blank" rel="noopener"><i data-lucide="${ic}"></i>${a}</a>`).join('')}</div></div></article>`).join('');
+ grid.innerHTML=P.map((p,i)=>`<article class="pj${i===0||i===P.length-1?' wide':''}" data-c="${p.c}"><div class="thumb" style="--t1:linear-gradient(150deg,${p.h},${p.h}55 60%,#0d0d0e)"><div class="win"><div class="dots"><i></i><i></i><i></i></div>${mock(p.m,p.h)}</div></div><div class="pb"><span class="ty">${p.ty}</span><h3>${p.t}</h3><p>${p.d}</p><ul>${p.f.map(f=>`<li>${f}</li>`).join('')}</ul><div class="tech">${p.x.map(t=>`<span>${t}</span>`).join('')}</div><div class="pl">${p.k.map(([a,u,ic])=>`<a href="${u}" target="_blank" rel="noopener"><i data-lucide="${ic}"></i>${a}</a>`).join('')}</div></div></article>`).join('');
  filt.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
   for(const x of filt.children)x.setAttribute("aria-pressed",x===b);
   grid.classList.toggle("all",b.dataset.k==="all");
@@ -176,7 +176,7 @@ if(form){
 
 /* ---------- waves ---------- */
 function waves(el){if(!el)return;const draw=()=>{const W=el.clientWidth,H=el.clientHeight;if(!W)return;let g='';
- for(let i=0;i<16;i++){const y0=H*(.55+i*.022),a=20+i*3,f=.004+i*.0002;let d=`M-80 ${y0}`;for(let x=-80;x<=W+80;x+=24)d+=` L${x} ${(y0+Math.sin(x*f+i*.5)*a).toFixed(1)}`;g+=`<path d="${d}" fill="none" stroke="#0c86f3" stroke-opacity="${(.05+i*.012).toFixed(3)}" stroke-width="1.2"/>`}
+ for(let i=0;i<16;i++){const y0=H*(.55+i*.022),a=20+i*3,f=.004+i*.0002;let d=`M-80 ${y0}`;for(let x=-80;x<=W+80;x+=24)d+=` L${x} ${(y0+Math.sin(x*f+i*.5)*a).toFixed(1)}`;g+=`<path d="${d}" fill="none" stroke="#c8d2df" stroke-opacity="${(.05+i*.012).toFixed(3)}" stroke-width="1.2"/>`}
  el.innerHTML=`<g>${g}</g>`};const ro=new ResizeObserver(draw);ro.observe(el)}
 document.querySelectorAll("svg.waves").forEach(waves);
 
