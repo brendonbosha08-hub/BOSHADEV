@@ -105,40 +105,40 @@ const B=[
   brief:"A neighbourhood café that wants to fill its quiet afternoons and get its pastries in front of office workers nearby.",
   pkg:"Website + social media",tier:"Websites, Tier 2",
   did:["Logo, colour palette and type","A month of posts: new menu items, offers and behind the scenes","Menu website with WhatsApp pre-orders"],
-  posts:[{v:"icon",bg:"light",fg:"dark",ic:"acc",h:"New: iced honey latte",s:"Cold, sweet, made with local honey",tag:"New on the menu"},
-         {v:"badge",bg:"acc",fg:"light",h:"Two-for-one Tuesdays",s:"Every pastry, 2pm to 5pm",disc:"2 for 1"},
-         {v:"type",bg:"dark",fg:"light",h:"Your corner table is waiting.",s:"Open daily from 7am"}],
-  site:{h:"Coffee worth the walk",p:"Freshly roasted beans, warm pastries and a quiet table.",cta:"See the menu"}},
+  posts:[{img:"mhiri-1",v:"icon",bg:"light",fg:"dark",ic:"acc",h:"New: iced honey latte",s:"Cold, sweet, made with local honey",tag:"New on the menu"},
+         {img:"mhiri-2",v:"badge",bg:"acc",fg:"light",h:"Two-for-one Tuesdays",s:"Every pastry, 2pm to 5pm",disc:"2 for 1"},
+         {img:"mhiri-3",v:"type",bg:"dark",fg:"light",h:"Your corner table is waiting.",s:"Open daily from 7am"}],
+  site:{img:"mhiri-site",h:"Coffee worth the walk",p:"Freshly roasted beans, warm pastries and a quiet table.",cta:"See the menu"}},
  {k:"bell",name:"Tsoka Fitness",ind:"Gym & training studio",font:"'Archivo Black',Impact,sans-serif",fw:400,
   c:{dark:"#111111",light:"#f4f4f2",acc:"#ff5a1f",mid:"#3a3a3a"},
   tl:"Train hard. Show up. Repeat.",
   brief:"A new training studio that needs members before opening day, with a strong, energetic look that stands out in the feed.",
   pkg:"Website + social + ads",tier:"Websites, Tier 3",
   did:["Bold logo and energetic visual style","Launch campaign: countdown posts and a free-class offer","Meta ad campaign aimed at people near the studio","Class timetable website with sign-up"],
-  posts:[{v:"type",bg:"acc",fg:"dark",h:"6-week strength challenge",s:"Starts Monday. 20 spots."},
-         {v:"icon",bg:"dark",fg:"light",ic:"acc",h:"First class free",s:"Bring a friend, train together",tag:"This month"},
-         {v:"badge",bg:"light",fg:"dark",h:"The 5am crew",s:"Early sessions, Monday to Friday",disc:"5am"}],
-  site:{h:"Stronger every week",p:"Coached classes, open gym and personal training.",cta:"Book a free class"}},
+  posts:[{img:"tsoka-1",v:"type",bg:"acc",fg:"dark",h:"6-week strength challenge",s:"Starts Monday. 20 spots."},
+         {img:"tsoka-2",v:"icon",bg:"dark",fg:"light",ic:"acc",h:"First class free",s:"Bring a friend, train together",tag:"This month"},
+         {img:"tsoka-3",v:"badge",bg:"light",fg:"dark",h:"The 5am crew",s:"Early sessions, Monday to Friday",disc:"5am"}],
+  site:{img:"tsoka-site",h:"Stronger every week",p:"Coached classes, open gym and personal training.",cta:"Book a free class"}},
  {k:"drop",name:"Vela Botanics",ind:"Natural skincare",font:"'Cormorant Garamond',Georgia,serif",fw:600,
   c:{dark:"#23392b",light:"#f6ece6",acc:"#c98b7a",mid:"#9caf88"},
   tl:"Gentle skincare from African botanicals.",
   brief:"A small skincare label moving from markets to online orders, needing a calm, premium identity and a shop customers can install.",
   pkg:"Web app + social media",tier:"Web apps, Tier 2",
   did:["Logo, packaging colours and type","Product launch posts and gift-season content","Installable shop app with WhatsApp chat"],
-  posts:[{v:"icon",bg:"light",fg:"dark",ic:"mid",h:"Baobab oil serum",s:"Light, fast-absorbing, everyday glow",tag:"Just launched"},
-         {v:"type",bg:"dark",fg:"light",h:"Slow mornings, soft skin.",s:"The morning ritual set"},
-         {v:"badge",bg:"mid",fg:"dark",h:"Gift sets are here",s:"Wrapped and ready to give",disc:"Gift"}],
-  site:{h:"Skincare, simply",p:"Small-batch oils and balms made from African botanicals.",cta:"Shop the range"}},
+  posts:[{img:"vela-1",v:"icon",bg:"light",fg:"dark",ic:"mid",h:"Baobab oil serum",s:"Light, fast-absorbing, everyday glow",tag:"Just launched"},
+         {img:"vela-2",v:"type",bg:"dark",fg:"light",h:"Slow mornings, soft skin.",s:"The morning ritual set"},
+         {img:"vela-3",v:"badge",bg:"mid",fg:"dark",h:"Gift sets are here",s:"Wrapped and ready to give",disc:"Gift"}],
+  site:{img:"vela-site",h:"Skincare, simply",p:"Small-batch oils and balms made from African botanicals.",cta:"Shop the range"}},
  {k:"car",name:"Gearline Motors",ind:"Car sales",font:"'Oswald',Impact,sans-serif",fw:600,
   c:{dark:"#0f1d3a",light:"#eef1f5",acc:"#e63946",mid:"#9aa6b8"},
   tl:"Quality used cars, honest prices.",
   brief:"A car dealer that wants more serious buyers and fewer time-wasters, with stock that is easy to browse and enquire about.",
   pkg:"Web app + social + ads",tier:"Web apps, Tier 3",
   did:["Logo refresh and showroom signage style","Weekly stock posts and test-drive offers","Targeted ad campaigns with enquiry tracking","Stock browsing app with enquiry and booking"],
-  posts:[{v:"icon",bg:"dark",fg:"light",ic:"acc",h:"Just in: low-mileage hatchbacks",s:"Inspected, serviced, ready to drive",tag:"New stock"},
-         {v:"badge",bg:"acc",fg:"light",h:"Trade in, drive out",s:"Bring your car for a same-day valuation",disc:"Trade-in"},
-         {v:"type",bg:"light",fg:"dark",h:"Test drives this weekend.",s:"Book a slot on WhatsApp"}],
-  site:{h:"Find your next car",p:"Browse inspected stock, book a test drive and get a fair trade-in offer.",cta:"Browse stock"}}
+  posts:[{img:"gear-1",v:"icon",bg:"dark",fg:"light",ic:"acc",h:"Just in: low-mileage hatchbacks",s:"Inspected, serviced, ready to drive",tag:"New stock"},
+         {img:"gear-2",v:"badge",bg:"acc",fg:"light",h:"Trade in, drive out",s:"Bring your car for a same-day valuation",disc:"Trade-in"},
+         {img:"gear-3",v:"type",bg:"light",fg:"dark",h:"Test drives this weekend.",s:"Book a slot on WhatsApp"}],
+  site:{img:"gear-site",h:"Find your next car",p:"Browse inspected stock, book a test drive and get a fair trade-in offer.",cta:"Browse stock"}}
 ];
 function post(b,p){
  const C=b.c,bg=C[p.bg],fg=C[p.fg];
@@ -146,12 +146,13 @@ function post(b,p){
  const ico=p.v==="icon"?`<div class="ico">${svg(b.k,C[p.ic])}</div>`:p.v==="type"?`<div class="ico" style="width:34%;right:9%;top:9%;opacity:.9">${svg(b.k,p.bg==="acc"?C.dark:C.acc)}</div>`:'';
  const disc=p.disc?`<div class="disc" style="background:${p.bg==="acc"?C.dark:C.acc};color:${p.bg==="acc"?C.light:(p.bg==="dark"?C.dark:C.light)}">${p.disc}</div>`:'';
  const tag=p.tag?`<span class="tag" style="background:${tagBg};color:${tagFg}">${p.tag}</span>`:'';
+ if(p.img)return `<div class="sp photo ${p.v}" style="background:${C.dark};color:#fff" role="img" aria-label="${b.name} social post: ${p.h}"><img class="ph" src="/assets/concepts/${p.img}.webp" alt="" loading="lazy" width="768" height="768"><div class="shade"></div>${disc}${tag}<div class="h" style="font-family:${b.font};font-weight:${b.fw}">${p.h}</div><div class="s">${p.s}</div></div>`;
  return `<div class="sp ${p.v}" style="background:${bg};color:${fg}" role="img" aria-label="${b.name} social post: ${p.h}">${ico}${disc}${tag}<div class="h" style="font-family:${b.font};font-weight:${b.fw}">${p.h}</div><div class="s">${p.s}</div></div>`;
 }
 function board(b){const C=b.c;
  return `<div class="board" style="background:${C.dark};color:${C.light}"><div><div class="lk"><span class="mk">${svg(b.k,C.acc)}</span><b style="font-family:${b.font};font-weight:${b.fw}">${b.name}</b></div><div class="tl">${b.tl}</div></div><div class="row"><div class="sw">${[C.dark,C.light,C.acc,C.mid].map(x=>`<i style="background:${x}"></i>`).join('')}</div><span class="aa" style="font-family:${b.font};font-weight:${b.fw};color:${C.acc}">Aa</span></div></div>`}
 function site(b){const C=b.c;
- return `<div class="site" style="background:${C.light};color:${C.dark}"><div class="bar"><i></i><i></i><i></i></div><div class="bd"><div class="nv"><b style="font-family:${b.font};font-weight:${b.fw}">${b.name}</b><span><em style="font-style:normal">Home</em><em style="font-style:normal">About</em><em style="font-style:normal">Contact</em></span></div><div><h5 style="font-family:${b.font};font-weight:${b.fw}">${b.site.h}</h5><p>${b.site.p}</p><span class="cta" style="background:${C.acc};color:${C.light}">${b.site.cta}</span></div><div class="art">${svg(b.k,C.acc)}</div></div></div>`}
+ return `<div class="site" style="background:${C.light};color:${C.dark}"><div class="bar"><i></i><i></i><i></i></div><div class="bd"><div class="nv"><b style="font-family:${b.font};font-weight:${b.fw}">${b.name}</b><span><em style="font-style:normal">Home</em><em style="font-style:normal">About</em><em style="font-style:normal">Contact</em></span></div><div><h5 style="font-family:${b.font};font-weight:${b.fw}">${b.site.h}</h5><p>${b.site.p}</p><span class="cta" style="background:${C.acc};color:${C.light}">${b.site.cta}</span></div><div class="art"><img src="/assets/concepts/${b.site.img}.webp" alt="" loading="lazy" width="1024" height="640"></div></div></div>`}
 put("brands",B.map((b,i)=>`<article class="brand${i%2?' flip':''}"><div class="bvis">${board(b)}${b.posts.map(p=>post(b,p)).join('')}${post(b,{v:"type",bg:"mid",fg:"dark",h:b.tl,s:b.name})}${site(b)}</div><div class="btxt"><span class="concept"><i data-lucide="sparkles" style="width:15px;height:15px"></i>Concept work · ${b.ind}</span><h3>${b.name}</h3><p>${b.brief}</p><div class="pk"><span>Package that fits</span><strong>${b.pkg} · ${b.tier}</strong></div><ul>${b.did.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn gho" style="align-self:flex-start" href="${q("a "+b.pkg.toLowerCase()+" package like the "+b.name+" concept")}" target="_blank" rel="noopener"><i data-lucide="message-circle"></i>Get this for my business</a></div></article>`).join(''));
 put("collage",[[0,0],[1,1],[2,0],[3,1],[0,1],[2,2]].map(([bi,pi])=>post(B[bi],B[bi].posts[pi])).join(''));
 put("trio",[[1,0],[0,1],[2,0]].map(([bi,pi])=>post(B[bi],B[bi].posts[pi])).join(''));

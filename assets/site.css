@@ -307,7 +307,11 @@ nav .links a[aria-current=page]{color:var(--ink);background:#111823}
 .site h5{margin:0;font-size:4.6cqw;line-height:1.02}
 .site p{font:400 1.8cqw/1.4 Inter,sans-serif;opacity:.8;margin-top:1.4cqw}
 .site .cta{display:inline-block;margin-top:2cqw;font:600 1.8cqw Inter,sans-serif;padding:1.2cqw 2.4cqw;border-radius:1cqw}
-.site .art svg{width:70%;display:block;margin-left:auto}
+.site .art img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:1.6cqw}
+.sp .ph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sp .shade{position:absolute;inset:0;background:linear-gradient(180deg,#0000 30%,#000000b8 100%)}
+.sp.photo .s{opacity:.92}
+.sp.photo .h{text-shadow:0 2px 12px #0006}
 .btxt{display:flex;flex-direction:column;gap:12px}
 .btxt h3{font-size:clamp(26px,3vw,36px);font-weight:800}
 .btxt p{color:var(--muted)}
