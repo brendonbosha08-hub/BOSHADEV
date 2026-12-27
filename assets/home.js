@@ -4,24 +4,19 @@ const setMenu=o=>{links.classList.toggle("open",o);menu.setAttribute("aria-expan
 menu.addEventListener("click",()=>setMenu(!links.classList.contains("open")));
 links.addEventListener("click",()=>setMenu(false));
 
-const reel=$("#reel"),pause=$("#pause"),picks=all("[data-clip]");
-const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
-let i=0,paused=calm;
+const reel=$("#reel"),pause=$("#pause");
+let paused=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const label=()=>{pause.textContent=paused?"▶":"⏸";pause.setAttribute("aria-label",paused?"Play":"Pause")};
-const play=()=>{if(!paused)reel.play().catch(()=>{paused=true;label()})};
-function show(n){i=n;const b=picks[n];
-  picks.forEach(x=>x.setAttribute("aria-pressed",x===b));
-  $("#now-name").textContent=b.textContent;$("#now-note").textContent=b.dataset.note;
-  reel.poster=`/assets/home/${b.dataset.clip}.webp`;reel.src=`/assets/home/${b.dataset.clip}.mp4`;play()}
-reel.addEventListener("ended",()=>show((i+1)%picks.length));
-picks.forEach((b,n)=>b.addEventListener("click",()=>show(n)));
+if(!paused)reel.play().catch(()=>{paused=true;label()});
 pause.addEventListener("click",()=>{paused=!paused;label();paused?reel.pause():reel.play()});
-label();play();
+label();
 
-// other videos load only when scrolled into view
-const seen=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;
-  if(e.isIntersecting){if(!v.src)v.src=v.dataset.src;if(!calm)v.play().catch(()=>{})}else v.pause()}),{threshold:.25});
-all("video.lazy").forEach(v=>{if(calm)v.controls=true;seen.observe(v)});
+// walkthrough videos load only when asked for
+const player=$("#player"),film=player.querySelector("video");
+all(".watch").forEach(btn=>btn.addEventListener("click",()=>{reel.pause();film.src=btn.dataset.video;player.showModal();film.play().catch(()=>{})}));
+player.addEventListener("close",()=>{film.pause();film.removeAttribute("src");film.load();if(!paused)reel.play().catch(()=>{})});
+player.querySelector(".shut").addEventListener("click",()=>player.close());
+player.addEventListener("click",e=>{if(e.target===player)player.close()});
 
 $("#form").addEventListener("submit",e=>{e.preventDefault();const f=e.target.elements;
   const svc=all("[name=svc]:checked").map(x=>x.value).join(", ");
