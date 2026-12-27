@@ -7,7 +7,7 @@ links.addEventListener("click",()=>setMenu(false));
 const reel=$("#reel"),pause=$("#pause"),picks=all("[data-clip]");
 const calm=matchMedia("(prefers-reduced-motion: reduce)").matches;
 let i=0,paused=calm;
-const label=()=>pause.textContent=paused?"Play":"Pause";
+const label=()=>{pause.textContent=paused?"▶":"⏸";pause.setAttribute("aria-label",paused?"Play":"Pause")};
 const play=()=>{if(!paused)reel.play().catch(()=>{paused=true;label()})};
 function show(n){i=n;const b=picks[n];
   picks.forEach(x=>x.setAttribute("aria-pressed",x===b));
@@ -24,4 +24,5 @@ const seen=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;
 all("video.lazy").forEach(v=>{if(calm)v.controls=true;seen.observe(v)});
 
 $("#form").addEventListener("submit",e=>{e.preventDefault();const f=e.target.elements;
-  location.href="https://wa.me/263778666380?text="+encodeURIComponent(`Hi Bosha, I'm ${f.name.value.trim()}.\n${f.msg.value.trim()}`)});
+  const svc=all("[name=svc]:checked").map(x=>x.value).join(", ");
+  location.href="https://wa.me/263778666380?text="+encodeURIComponent(`Hi Bosha, I'm ${f.name.value.trim()}.\n${svc?`I need: ${svc}.\n`:""}${f.msg.value.trim()}`)});
